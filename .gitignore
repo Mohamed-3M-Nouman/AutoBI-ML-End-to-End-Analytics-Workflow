@@ -1,0 +1,38 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+venv/
+ENV/
+env/
+
+# IDE / Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Project-specific databases & storage
+memory.sqlite
+memory.sqlite-shm
+memory.sqlite-wal
+chroma_db/
+
+# Agent Workspaces (Outputs, temporary files, plots, custom projects)
+workspace/
+
+# Generated visual / HTML outputs
+*.html
+
+# Scratch & test scripts
+test.txt

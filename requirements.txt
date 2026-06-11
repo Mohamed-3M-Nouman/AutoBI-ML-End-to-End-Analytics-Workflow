@@ -1,0 +1,40 @@
+# ==============================================================================
+# AutoBI-ML End-to-End Analytics Workflow - Project Dependencies
+# ==============================================================================
+# To install all packages at once, run:
+#   pip install -r requirements.txt
+# ==============================================================================
+
+# Core ML & Deep Learning (For local "sentence-transformers" embedding provider)
+torch
+sentence-transformers
+
+# LangChain Framework & Core Utilities
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+
+# LangGraph Agentic Framework & Persistence Checkpointer
+langgraph
+langgraph-checkpoint-sqlite
+
+# LLM Providers
+langchain-google-genai
+langchain-ollama
+
+# Tracing & Observability
+langsmith
+
+# Vector Database & Storage
+chromadb
+
+# Document Parsing & Loaders
+pypdf
+
+# Streamlit Web UI
+streamlit
+
+# Utility Packages
+python-dotenv
+tqdm
